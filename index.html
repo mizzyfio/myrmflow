@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MyrmFlow — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:     #09071a;
+  --gold:   #f5a623;
+  --text:   #ddd8f8;
+  --muted:  #5a5272;
+  --border: rgba(255,255,255,0.07);
+  --surface: #111028;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', system-ui, sans-serif;
+  font-size: 15px;
+  line-height: 1.8;
+  padding: 0 20px 80px;
+}
+
+.wrap {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+header {
+  padding: 48px 0 40px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 48px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.logo-icon { font-size: 28px; }
+
+.logo-text {
+  font-family: 'Syne', sans-serif;
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--gold);
+  letter-spacing: .04em;
+}
+
+.doc-title {
+  font-family: 'Syne', sans-serif;
+  font-size: 28px;
+  font-weight: 800;
+  margin-top: 16px;
+  line-height: 1.2;
+}
+
+.doc-date {
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+h2 {
+  font-family: 'Syne', sans-serif;
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--gold);
+  margin: 40px 0 12px;
+}
+
+p { margin-bottom: 16px; color: #c8c0e8; }
+
+ul {
+  margin: 0 0 16px 20px;
+  color: #c8c0e8;
+}
+
+ul li { margin-bottom: 6px; }
+
+.highlight {
+  background: rgba(245,166,35,0.08);
+  border: 1px solid rgba(245,166,35,0.2);
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 24px 0;
+  color: var(--text);
+}
+
+.highlight strong { color: var(--gold); }
+
+footer {
+  margin-top: 60px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+}
+
+a { color: var(--gold); text-decoration: none; }
+a:hover { text-decoration: underline; }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="logo">
+      <span class="logo-icon">🐜</span>
+      <span class="logo-text">MyrmFlow</span>
+    </div>
+    <div class="doc-title">Privacy Policy</div>
+    <div class="doc-date">Last updated: January 2025</div>
+  </header>
+
+  <div class="highlight">
+    <strong>Short version:</strong> MyrmFlow does not collect, store, transmit, or share any personal data. Everything you save stays on your device, inside your own browser.
+  </div>
+
+  <h2>1. What MyrmFlow Does</h2>
+  <p>MyrmFlow is a Chrome extension that allows you to save web links into organized collections called Hives. You can add notes, reorder links, and access them from a persistent sidebar — all locally, within your browser.</p>
+
+  <h2>2. Data We Do NOT Collect</h2>
+  <p>MyrmFlow does not collect, transmit, or store any of the following:</p>
+  <ul>
+    <li>Personal identification information (name, email, age, ID)</li>
+    <li>Health or financial information</li>
+    <li>Authentication credentials (passwords, PINs)</li>
+    <li>Personal communications (emails, messages, chats)</li>
+    <li>Location data (IP address, GPS, region)</li>
+    <li>Browsing history or web activity monitoring</li>
+    <li>Page content, text, images, or any site data</li>
+    <li>Keystrokes, mouse movements, or clicks</li>
+  </ul>
+
+  <h2>3. What MyrmFlow Stores Locally</h2>
+  <p>When you explicitly press <strong>Ctrl+Shift+H</strong> to save a page, MyrmFlow stores the following data <strong>locally in your browser</strong> using the Chrome Storage API:</p>
+  <ul>
+    <li>The URL of the saved page</li>
+    <li>The page title</li>
+    <li>The page favicon (icon)</li>
+    <li>A short note you type (optional)</li>
+    <li>A YouTube timestamp (if saving a YouTube video)</li>
+    <li>The name and settings of your Hives and Chambers</li>
+  </ul>
+  <p>This data never leaves your device. It is not sent to any server, cloud service, or third party — ever.</p>
+
+  <h2>4. No Servers, No Accounts</h2>
+  <p>MyrmFlow has no backend server, no database, and no user accounts. There is no sign-up, no login, and no network communication initiated by the extension. The extension operates entirely offline, within your local browser environment.</p>
+
+  <h2>5. No Third-Party Sharing</h2>
+  <p>We do not sell, rent, trade, or transfer any user data to third parties. There are no analytics, advertising SDKs, or tracking libraries included in MyrmFlow.</p>
+
+  <h2>6. Permissions Explained</h2>
+  <p>MyrmFlow requests the following Chrome permissions, each with a specific and limited purpose:</p>
+  <ul>
+    <li><strong>activeTab</strong> — To read the URL, title and favicon of the current tab only when you trigger the save action.</li>
+    <li><strong>tabs</strong> — To open saved links in a new tab when you click them in the sidebar.</li>
+    <li><strong>storage</strong> — To save your Hives and links locally on your device.</li>
+    <li><strong>scripting</strong> — To display the save overlay on the current page when you press the shortcut.</li>
+    <li><strong>sidePanel</strong> — To show the MyrmFlow sidebar panel in Chrome.</li>
+    <li><strong>Host permissions (&lt;all_urls&gt;)</strong> — Required to inject the save overlay on any page you choose to save. MyrmFlow does not read or process the content of any page.</li>
+  </ul>
+
+  <h2>7. Data Portability</h2>
+  <p>You can export any Hive as a <code>.myrmflow</code> file at any time. This file is stored on your local device and is under your full control. You can delete, share, or import it on any computer.</p>
+
+  <h2>8. Data Deletion</h2>
+  <p>To delete all MyrmFlow data, simply remove the extension from Chrome. All locally stored data will be permanently deleted along with it. You can also delete individual Hives or cells directly within the extension interface.</p>
+
+  <h2>9. Children's Privacy</h2>
+  <p>MyrmFlow does not collect any data from anyone, including children under 13. The extension is a simple organizational tool with no user accounts or data collection.</p>
+
+  <h2>10. Changes to This Policy</h2>
+  <p>If we ever make changes to this Privacy Policy, we will update the "Last updated" date at the top of this page. Since MyrmFlow does not collect contact information, we cannot notify users directly — please check this page periodically.</p>
+
+  <h2>11. Contact</h2>
+  <p>If you have questions about this Privacy Policy, please open an issue on our GitHub repository or contact us through the Chrome Web Store support page.</p>
+
+  <footer>
+    <p>© 2025 MyrmFlow · <a href="https://chromewebstore.google.com" target="_blank">Chrome Web Store</a></p>
+    <p style="margin-top:6px">This extension does not collect any user data.</p>
+  </footer>
+
+</div>
+</body>
+</html>
